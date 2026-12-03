@@ -1,0 +1,21 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw PGNs, binary shards, checkpoints & local binaries
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+tools/
+
+# OS & IDE
+.env
+.vscode/
+.DS_Store
+Thumbs.db

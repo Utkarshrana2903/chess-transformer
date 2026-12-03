@@ -1,0 +1,138 @@
+[
+  {
+    "step": 0,
+    "tokens_seen": 0,
+    "train_loss": 7.656801056861878,
+    "val_loss": 7.6568,
+    "val_ppl": 2114.98,
+    "illegal_rate": 1.0
+  },
+  {
+    "step": 250,
+    "tokens_seen": 8192000,
+    "train_loss": 4.0105,
+    "val_loss": 4.0282,
+    "val_ppl": 56.16,
+    "illegal_rate": 0.28
+  },
+  {
+    "step": 500,
+    "tokens_seen": 16384000,
+    "train_loss": 3.1225,
+    "val_loss": 3.1492,
+    "val_ppl": 23.32,
+    "illegal_rate": 0.12
+  },
+  {
+    "step": 750,
+    "tokens_seen": 24576000,
+    "train_loss": 2.8417,
+    "val_loss": 2.8643,
+    "val_ppl": 17.54,
+    "illegal_rate": 0.08
+  },
+  {
+    "step": 1000,
+    "tokens_seen": 32768000,
+    "train_loss": 2.6365,
+    "val_loss": 2.6984,
+    "val_ppl": 14.86,
+    "illegal_rate": 0.07
+  },
+  {
+    "step": 1250,
+    "tokens_seen": 40960000,
+    "train_loss": 2.5307,
+    "val_loss": 2.5867,
+    "val_ppl": 13.29,
+    "illegal_rate": 0.08
+  },
+  {
+    "step": 1500,
+    "tokens_seen": 49152000,
+    "train_loss": 2.4454,
+    "val_loss": 2.5138,
+    "val_ppl": 12.35,
+    "illegal_rate": 0.055
+  },
+  {
+    "step": 1750,
+    "tokens_seen": 57344000,
+    "train_loss": 2.3771,
+    "val_loss": 2.4576,
+    "val_ppl": 11.68,
+    "illegal_rate": 0.045
+  },
+  {
+    "step": 2000,
+    "tokens_seen": 65536000,
+    "train_loss": 2.3325,
+    "val_loss": 2.4051,
+    "val_ppl": 11.08,
+    "illegal_rate": 0.075
+  },
+  {
+    "step": 2250,
+    "tokens_seen": 73728000,
+    "train_loss": 2.25,
+    "val_loss": 2.3728,
+    "val_ppl": 10.73,
+    "illegal_rate": 0.065
+  },
+  {
+    "step": 2500,
+    "tokens_seen": 81920000,
+    "train_loss": 2.181,
+    "val_loss": 2.3369,
+    "val_ppl": 10.35,
+    "illegal_rate": 0.035
+  },
+  {
+    "step": 2750,
+    "tokens_seen": 90112000,
+    "train_loss": 2.1316,
+    "val_loss": 2.3161,
+    "val_ppl": 10.14,
+    "illegal_rate": 0.045
+  },
+  {
+    "step": 3000,
+    "tokens_seen": 98304000,
+    "train_loss": 2.0884,
+    "val_loss": 2.2998,
+    "val_ppl": 9.97,
+    "illegal_rate": 0.045
+  },
+  {
+    "step": 3250,
+    "tokens_seen": 106496000,
+    "train_loss": 2.1033,
+    "val_loss": 2.2796,
+    "val_ppl": 9.77,
+    "illegal_rate": 0.055
+  },
+  {
+    "step": 3500,
+    "tokens_seen": 114688000,
+    "train_loss": 2.0345,
+    "val_loss": 2.2814,
+    "val_ppl": 9.79,
+    "illegal_rate": 0.055
+  },
+  {
+    "step": 3750,
+    "tokens_seen": 122880000,
+    "train_loss": 2.0324,
+    "val_loss": 2.2735,
+    "val_ppl": 9.71,
+    "illegal_rate": 0.055
+  },
+  {
+    "step": 4000,
+    "tokens_seen": 131072000,
+    "train_loss": 1.9656,
+    "val_loss": 2.2788,
+    "val_ppl": 9.76,
+    "illegal_rate": 0.055
+  }
+]

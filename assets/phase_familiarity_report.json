@@ -1,0 +1,208 @@
+{
+  "step": 3750,
+  "total_turns": 5140,
+  "phase_x_familiarity": [
+    {
+      "phase": "Opening",
+      "familiarity": "Seen in train",
+      "n": 525,
+      "raw_top1_legal_pct": 100.0,
+      "avg_ply": 7.5,
+      "avg_legal_moves": 31.1,
+      "avg_mat_imb": 0.2
+    },
+    {
+      "phase": "Opening",
+      "familiarity": "Unseen",
+      "n": 555,
+      "raw_top1_legal_pct": 98.92,
+      "avg_ply": 13.1,
+      "avg_legal_moves": 36.0,
+      "avg_mat_imb": 1.1
+    },
+    {
+      "phase": "Middlegame",
+      "familiarity": "Seen in train",
+      "n": 32,
+      "raw_top1_legal_pct": 100.0,
+      "avg_ply": 23.1,
+      "avg_legal_moves": 37.8,
+      "avg_mat_imb": 0.5
+    },
+    {
+      "phase": "Middlegame",
+      "familiarity": "Unseen",
+      "n": 2297,
+      "raw_top1_legal_pct": 90.51,
+      "avg_ply": 42.1,
+      "avg_legal_moves": 39.1,
+      "avg_mat_imb": 7.4
+    },
+    {
+      "phase": "Endgame",
+      "familiarity": "Unseen",
+      "n": 1731,
+      "raw_top1_legal_pct": 84.17,
+      "avg_ply": 74.2,
+      "avg_legal_moves": 21.7,
+      "avg_mat_imb": 8.3
+    }
+  ],
+  "phase_x_imbalance_unseen": [
+    {
+      "phase": "Opening",
+      "imbalance": "Balanced (0-2)",
+      "n": 465,
+      "raw_top1_legal_pct": 100.0,
+      "avg_ply": 12.7,
+      "avg_legal_moves": 35.0,
+      "avg_mat_imb": 0.3
+    },
+    {
+      "phase": "Opening",
+      "imbalance": "Moderate (3-6)",
+      "n": 68,
+      "raw_top1_legal_pct": 97.06,
+      "avg_ply": 14.7,
+      "avg_legal_moves": 38.9,
+      "avg_mat_imb": 3.8
+    },
+    {
+      "phase": "Opening",
+      "imbalance": "High (7+)",
+      "n": 22,
+      "raw_top1_legal_pct": 81.82,
+      "avg_ply": 16.5,
+      "avg_legal_moves": 47.4,
+      "avg_mat_imb": 10.2
+    },
+    {
+      "phase": "Middlegame",
+      "imbalance": "Balanced (0-2)",
+      "n": 1055,
+      "raw_top1_legal_pct": 96.11,
+      "avg_ply": 36.5,
+      "avg_legal_moves": 36.6,
+      "avg_mat_imb": 0.5
+    },
+    {
+      "phase": "Middlegame",
+      "imbalance": "Moderate (3-6)",
+      "n": 471,
+      "raw_top1_legal_pct": 90.02,
+      "avg_ply": 41.8,
+      "avg_legal_moves": 33.6,
+      "avg_mat_imb": 4.0
+    },
+    {
+      "phase": "Middlegame",
+      "imbalance": "High (7+)",
+      "n": 771,
+      "raw_top1_legal_pct": 83.14,
+      "avg_ply": 49.9,
+      "avg_legal_moves": 45.9,
+      "avg_mat_imb": 18.8
+    },
+    {
+      "phase": "Endgame",
+      "imbalance": "Balanced (0-2)",
+      "n": 383,
+      "raw_top1_legal_pct": 90.08,
+      "avg_ply": 71.0,
+      "avg_legal_moves": 16.1,
+      "avg_mat_imb": 1.0
+    },
+    {
+      "phase": "Endgame",
+      "imbalance": "Moderate (3-6)",
+      "n": 494,
+      "raw_top1_legal_pct": 84.62,
+      "avg_ply": 75.1,
+      "avg_legal_moves": 17.8,
+      "avg_mat_imb": 4.4
+    },
+    {
+      "phase": "Endgame",
+      "imbalance": "High (7+)",
+      "n": 854,
+      "raw_top1_legal_pct": 81.26,
+      "avg_ply": 75.1,
+      "avg_legal_moves": 26.5,
+      "avg_mat_imb": 13.8
+    }
+  ],
+  "phase_x_branching_unseen": [
+    {
+      "phase": "Middlegame",
+      "legal_moves_bucket": "Low (1-15)",
+      "n": 133,
+      "raw_top1_legal_pct": 76.69,
+      "avg_ply": 54.0,
+      "avg_legal_moves": 3.5,
+      "avg_mat_imb": 6.6
+    },
+    {
+      "phase": "Middlegame",
+      "legal_moves_bucket": "Medium (16-30)",
+      "n": 265,
+      "raw_top1_legal_pct": 87.92,
+      "avg_ply": 46.2,
+      "avg_legal_moves": 26.8,
+      "avg_mat_imb": 3.8
+    },
+    {
+      "phase": "Middlegame",
+      "legal_moves_bucket": "High (31-45)",
+      "n": 1261,
+      "raw_top1_legal_pct": 94.61,
+      "avg_ply": 38.0,
+      "avg_legal_moves": 38.1,
+      "avg_mat_imb": 3.6
+    },
+    {
+      "phase": "Middlegame",
+      "legal_moves_bucket": "Very High (46+)",
+      "n": 638,
+      "raw_top1_legal_pct": 86.36,
+      "avg_ply": 46.1,
+      "avg_legal_moves": 53.6,
+      "avg_mat_imb": 16.4
+    },
+    {
+      "phase": "Endgame",
+      "legal_moves_bucket": "Low (1-15)",
+      "n": 655,
+      "raw_top1_legal_pct": 79.69,
+      "avg_ply": 77.7,
+      "avg_legal_moves": 8.2,
+      "avg_mat_imb": 6.2
+    },
+    {
+      "phase": "Endgame",
+      "legal_moves_bucket": "Medium (16-30)",
+      "n": 624,
+      "raw_top1_legal_pct": 87.18,
+      "avg_ply": 70.4,
+      "avg_legal_moves": 22.0,
+      "avg_mat_imb": 5.2
+    },
+    {
+      "phase": "Endgame",
+      "legal_moves_bucket": "High (31-45)",
+      "n": 340,
+      "raw_top1_legal_pct": 86.18,
+      "avg_ply": 72.6,
+      "avg_legal_moves": 37.7,
+      "avg_mat_imb": 13.2
+    },
+    {
+      "phase": "Endgame",
+      "legal_moves_bucket": "Very High (46+)",
+      "n": 112,
+      "raw_top1_legal_pct": 87.5,
+      "avg_ply": 79.5,
+      "avg_legal_moves": 50.5,
+      "avg_mat_imb": 22.9
+    }
+  ]
+}

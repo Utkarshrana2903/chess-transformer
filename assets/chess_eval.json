@@ -1,0 +1,130 @@
+{
+  "step": 3750,
+  "legality_audit": {
+    "n_probes": 1000,
+    "top1_legal_pct": 96.7,
+    "top1_illegal_pct": 3.3,
+    "top5_legal_pct": 99.8
+  },
+  "ablation": [
+    {
+      "opponent": "Random",
+      "mode": "Unconstrained",
+      "conditioning": "favorable",
+      "games": 50,
+      "wins": 7,
+      "draws": 2,
+      "losses": 41,
+      "illegal_forfeits": 41,
+      "score_pct": 16.0,
+      "raw_legal_pct": 95.77,
+      "avg_plies": 37.5
+    },
+    {
+      "opponent": "Random",
+      "mode": "Constrained",
+      "conditioning": "unconditioned",
+      "games": 50,
+      "wins": 31,
+      "draws": 19,
+      "losses": 0,
+      "illegal_forfeits": 0,
+      "score_pct": 81.0,
+      "raw_legal_pct": 87.17,
+      "avg_plies": 91.0
+    },
+    {
+      "opponent": "Random",
+      "mode": "Constrained",
+      "conditioning": "draw",
+      "games": 50,
+      "wins": 25,
+      "draws": 25,
+      "losses": 0,
+      "illegal_forfeits": 0,
+      "score_pct": 75.0,
+      "raw_legal_pct": 88.32,
+      "avg_plies": 88.4
+    },
+    {
+      "opponent": "Random",
+      "mode": "Constrained",
+      "conditioning": "favorable",
+      "games": 50,
+      "wins": 31,
+      "draws": 19,
+      "losses": 0,
+      "illegal_forfeits": 0,
+      "score_pct": 81.0,
+      "raw_legal_pct": 88.92,
+      "avg_plies": 86.6
+    }
+  ],
+  "stockfish_ladder": [
+    {
+      "opponent": "Stockfish (Skill 0, depth 1)",
+      "mode": "Constrained",
+      "conditioning": "favorable",
+      "games": 50,
+      "wins": 1,
+      "draws": 14,
+      "losses": 35,
+      "illegal_forfeits": 0,
+      "score_pct": 16.0,
+      "raw_legal_pct": 85.08,
+      "avg_plies": 103.2
+    },
+    {
+      "opponent": "Stockfish (Full, nodes=10)",
+      "mode": "Constrained",
+      "conditioning": "favorable",
+      "games": 50,
+      "wins": 0,
+      "draws": 0,
+      "losses": 50,
+      "illegal_forfeits": 0,
+      "score_pct": 0.0,
+      "raw_legal_pct": 94.6,
+      "avg_plies": 56.0
+    },
+    {
+      "opponent": "Stockfish (Full, nodes=100)",
+      "mode": "Constrained",
+      "conditioning": "favorable",
+      "games": 50,
+      "wins": 2,
+      "draws": 3,
+      "losses": 45,
+      "illegal_forfeits": 0,
+      "score_pct": 7.0,
+      "raw_legal_pct": 86.52,
+      "avg_plies": 77.3
+    },
+    {
+      "opponent": "Stockfish (Full, depth=1)",
+      "mode": "Constrained",
+      "conditioning": "favorable",
+      "games": 50,
+      "wins": 0,
+      "draws": 1,
+      "losses": 49,
+      "illegal_forfeits": 0,
+      "score_pct": 1.0,
+      "raw_legal_pct": 94.81,
+      "avg_plies": 55.9
+    },
+    {
+      "opponent": "Stockfish (Full, depth=2)",
+      "mode": "Constrained",
+      "conditioning": "favorable",
+      "games": 50,
+      "wins": 0,
+      "draws": 4,
+      "losses": 46,
+      "illegal_forfeits": 0,
+      "score_pct": 4.0,
+      "raw_legal_pct": 82.01,
+      "avg_plies": 89.8
+    }
+  ]
+}

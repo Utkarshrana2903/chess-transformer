@@ -1,0 +1,17 @@
+{
+  "train_tokens": 19639019,
+  "val_tokens": 400541,
+  "smoothing": 0.1,
+  "uniform": {
+    "val_loss": 7.5878,
+    "val_ppl": 1974.0
+  },
+  "unigram": {
+    "val_loss": 6.5891,
+    "val_ppl": 727.11
+  },
+  "bigram": {
+    "val_loss": 5.4152,
+    "val_ppl": 224.81
+  }
+}

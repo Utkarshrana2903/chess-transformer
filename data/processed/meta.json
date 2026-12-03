@@ -1,0 +1,10 @@
+{
+  "source": "hf://Lichess/standard-chess-games/2016-01",
+  "min_elo": 1800,
+  "min_plies": 30,
+  "scanned_games": 995424,
+  "accepted_games": 250000,
+  "train_tokens": 19639019,
+  "val_tokens": 400541,
+  "vocab_size": 1974
+}

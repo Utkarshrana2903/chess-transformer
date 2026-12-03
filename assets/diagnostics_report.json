@@ -1,0 +1,197 @@
+{
+  "step": 3750,
+  "statistical_baselines": [
+    {
+      "model": "Unigram Baseline",
+      "probes": 1000,
+      "top1_legal_pct": 5.7,
+      "top5_legal_pct": 29.7
+    },
+    {
+      "model": "Bigram Baseline",
+      "probes": 1000,
+      "top1_legal_pct": 24.6,
+      "top5_legal_pct": 67.4
+    },
+    {
+      "model": "ChessTransformer (15.7M)",
+      "probes": 1000,
+      "top1_legal_pct": 96.7,
+      "top5_legal_pct": 99.8
+    }
+  ],
+  "controlled_2x2": [
+    {
+      "config": "A: Greedy (temp=0.0), Unconstrained",
+      "games": 40,
+      "w_d_l": "6/1/33",
+      "forfeits": 33,
+      "score_pct": 16.2,
+      "ci_95": "[7.9%, 30.5%]",
+      "raw_top1_legal_pct": 95.97,
+      "raw_chosen_legal_pct": 95.97,
+      "avg_plies": 39.6
+    },
+    {
+      "config": "B: Sample (temp=0.2), Unconstrained",
+      "games": 40,
+      "w_d_l": "8/0/32",
+      "forfeits": 32,
+      "score_pct": 20.0,
+      "ci_95": "[10.5%, 34.8%]",
+      "raw_top1_legal_pct": 95.47,
+      "raw_chosen_legal_pct": 96.18,
+      "avg_plies": 40.6
+    },
+    {
+      "config": "C: Greedy (temp=0.0), Legal-Masked",
+      "games": 40,
+      "w_d_l": "22/18/0",
+      "forfeits": 0,
+      "score_pct": 77.5,
+      "ci_95": "[62.5%, 87.7%]",
+      "raw_top1_legal_pct": 88.87,
+      "raw_chosen_legal_pct": 88.87,
+      "avg_plies": 84.5
+    },
+    {
+      "config": "D: Sample (temp=0.2), Legal-Masked",
+      "games": 40,
+      "w_d_l": "27/13/0",
+      "forfeits": 0,
+      "score_pct": 83.8,
+      "ci_95": "[69.5%, 92.1%]",
+      "raw_top1_legal_pct": 88.61,
+      "raw_chosen_legal_pct": 89.0,
+      "avg_plies": 76.5
+    }
+  ],
+  "legality_vs_length": {
+    "Self-Play (4-ply val openings)": [
+      {
+        "ply_bucket": "0-10",
+        "samples": 210,
+        "raw_top1_legal_pct": 100.0,
+        "avg_pieces": 31.5,
+        "avg_mat_imb": 0.1,
+        "in_train_pct": 97.6
+      },
+      {
+        "ply_bucket": "11-20",
+        "samples": 300,
+        "raw_top1_legal_pct": 100.0,
+        "avg_pieces": 30.2,
+        "avg_mat_imb": 0.2,
+        "in_train_pct": 48.7
+      },
+      {
+        "ply_bucket": "21-40",
+        "samples": 598,
+        "raw_top1_legal_pct": 99.16,
+        "avg_pieces": 26.7,
+        "avg_mat_imb": 1.0,
+        "in_train_pct": 4.3
+      },
+      {
+        "ply_bucket": "41-60",
+        "samples": 580,
+        "raw_top1_legal_pct": 91.55,
+        "avg_pieces": 20.0,
+        "avg_mat_imb": 3.1,
+        "in_train_pct": 0.0
+      },
+      {
+        "ply_bucket": "61-100",
+        "samples": 888,
+        "raw_top1_legal_pct": 85.47,
+        "avg_pieces": 12.8,
+        "avg_mat_imb": 4.9,
+        "in_train_pct": 0.0
+      }
+    ],
+    "vs. Random": [
+      {
+        "ply_bucket": "0-10",
+        "samples": 162,
+        "raw_top1_legal_pct": 100.0,
+        "avg_pieces": 31.7,
+        "avg_mat_imb": 0.3,
+        "in_train_pct": 37.0
+      },
+      {
+        "ply_bucket": "11-20",
+        "samples": 145,
+        "raw_top1_legal_pct": 97.93,
+        "avg_pieces": 30.3,
+        "avg_mat_imb": 3.3,
+        "in_train_pct": 0.0
+      },
+      {
+        "ply_bucket": "21-40",
+        "samples": 282,
+        "raw_top1_legal_pct": 91.84,
+        "avg_pieces": 26.4,
+        "avg_mat_imb": 11.1,
+        "in_train_pct": 0.0
+      },
+      {
+        "ply_bucket": "41-60",
+        "samples": 257,
+        "raw_top1_legal_pct": 79.77,
+        "avg_pieces": 21.4,
+        "avg_mat_imb": 19.8,
+        "in_train_pct": 0.0
+      },
+      {
+        "ply_bucket": "61-100",
+        "samples": 299,
+        "raw_top1_legal_pct": 73.24,
+        "avg_pieces": 15.4,
+        "avg_mat_imb": 23.4,
+        "in_train_pct": 0.0
+      }
+    ],
+    "vs. Stockfish (Skill 0, d=1)": [
+      {
+        "ply_bucket": "0-10",
+        "samples": 165,
+        "raw_top1_legal_pct": 100.0,
+        "avg_pieces": 31.8,
+        "avg_mat_imb": 0.1,
+        "in_train_pct": 66.7
+      },
+      {
+        "ply_bucket": "11-20",
+        "samples": 150,
+        "raw_top1_legal_pct": 98.67,
+        "avg_pieces": 30.8,
+        "avg_mat_imb": 0.5,
+        "in_train_pct": 0.7
+      },
+      {
+        "ply_bucket": "21-40",
+        "samples": 300,
+        "raw_top1_legal_pct": 97.33,
+        "avg_pieces": 26.9,
+        "avg_mat_imb": 1.9,
+        "in_train_pct": 0.0
+      },
+      {
+        "ply_bucket": "41-60",
+        "samples": 293,
+        "raw_top1_legal_pct": 82.94,
+        "avg_pieces": 20.6,
+        "avg_mat_imb": 4.6,
+        "in_train_pct": 0.0
+      },
+      {
+        "ply_bucket": "61-100",
+        "samples": 381,
+        "raw_top1_legal_pct": 72.97,
+        "avg_pieces": 14.9,
+        "avg_mat_imb": 7.4,
+        "in_train_pct": 0.0
+      }
+    ]
+  }
+}

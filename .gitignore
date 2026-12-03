@@ -1,0 +1,24 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*\$py.class
+.pytest_cache/
+
+# Raw datasets, tokenized binaries, and model checkpoints
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.bin
+checkpoints/*.pt
+
+# Local Stockfish binary (downloaded via setup script)
+tools/stockfish/*
+!tools/stockfish/.gitkeep
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
